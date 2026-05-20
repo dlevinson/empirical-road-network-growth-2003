@@ -1,0 +1,1 @@
+code for perpendicular distances from start and end-----if(ay==by){apdist=abs(pax-ax);bpdist=abs(pbx-bx);}	else{m=(float)(ax-bx)/(by-ay); c=-m*ax+ay;		apdist=fabs(pay-m*pax-c)/sqrt(1+m*m);		c=-m*bx+by;		bpdist=fabs(pby-m*pbx-c)/sqrt(1+m*m);		}

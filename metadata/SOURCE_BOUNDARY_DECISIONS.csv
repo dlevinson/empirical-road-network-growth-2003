@@ -1,0 +1,58 @@
+source_relative_path,decision,reason
+.DS_Store,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+2020.xls,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+AADT.dta,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+AADT_ data,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+Adjacent_links/adj.c,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+Adjacent_links/back.txt,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+Adjacent_links/entry.txt,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+Adjacent_links/network,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Adjacent_links/network Data/CWSettingsMacOS.stg,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Adjacent_links/network Data/PPC Std C Console/TargetDataMacOS.tdt,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Adjacent_links/network.out,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Adjacent_links/network.out.idb,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Adjacent_links/network.out.out,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Adjacent_links/network.out.xSYM,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Adjacent_links/output.txt,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+Adjacent_links.zip,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Minneapolis Map.jpg,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+ReadMe.rtf,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+TRBpaper_netexpn.doc,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Thesis/.DS_Store,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Thesis/AllHighways.dta,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+Thesis/MCD.dta,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+Thesis/Presentation/Network_growth.ppt,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Thesis/Presentation/algo_results.ppt,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Thesis/Presentation/build_network.ppt,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Thesis/Presentation/expn_model.ppt,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Thesis/ReadMe.rtf,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+Thesis/TrunkHighways.dta,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+Thesis/alldetectordata,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+Thesis/budget_$2000.dta,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+Thesis/hennepin_csah.dta,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+Thesis/interstate.dta,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+Thesis/network_thesis.doc,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Thesis/newlink_network.dta,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+Thesis/papers/New_constr.pdf,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Thesis/papers/induced_demand.pdf,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Thesis/papers/induced_supply.pdf,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Thesis/papers/net_expn.doc,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+Thesis/papers/new_constr.doc,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+costfn/All_projects,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+costfn/TIPS_projects,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+costfn/constr,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+costfn/cost.dta,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+costfn/hennepin_projects,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+parallel_links/entry.txt,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+parallel_links/entry1.txt,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+parallel_links/para.c,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+parallel_links/parallel,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+parallel_links/parallel Data/CWSettingsMacOS.stg,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+parallel_links/parallel Data/PPC Std C Console/TargetDataMacOS.tdt,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+parallel_links/parallel-report,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+parallel_links/parallel.out,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+parallel_links/parallel.out.xSYM,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+parallel_links/paraout.txt,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+parallel_links/parts,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
+parallel_links.zip,exclude_from_archive_package,"Excluded as duplicate archive/build artifact, presentation, draft/thesis/paper copy, map image, system file, or adjacent project context rather than necessary paper data/code."
+rama-pavi-bhanu95.dta,include_in_shared_source,Included because it directly supports the Twin Cities network-growth data/code described in the 2003 paper family.
